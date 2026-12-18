@@ -1,0 +1,11 @@
+{
+  "name": "LeGo1 RGB Restore",
+  "author": "samatsea",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["legion-go", "rgb", "bazzite"],
+    "description": "Brings the first-generation Legion Go joystick ring lighting back after sleep on Bazzite.",
+    "image": ""
+  }
+}

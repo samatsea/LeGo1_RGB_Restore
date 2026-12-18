@@ -1,0 +1,9 @@
+{
+  "name": "lego1-rgb-restore",
+  "version": "0.1.4",
+  "description": "Restores first-generation Legion Go joystick ring brightness after sleep on Bazzite.",
+  "type": "module",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "author": "samatsea"
+}
